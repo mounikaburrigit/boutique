@@ -1,0 +1,320 @@
+.shop-page {
+  padding-top: 90px;
+}
+
+/* HERO */
+
+.shop-hero {
+  height: 60vh;
+
+  background-image: url("https://images.unsplash.com/photo-1483985988355-763728e1935b");
+
+  background-size: cover;
+  background-position: center;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shop-overlay {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.shop-hero-content {
+  position: relative;
+  z-index: 2;
+
+  text-align: center;
+}
+
+.shop-hero-content p {
+  color: #ff4d8d;
+
+  letter-spacing: 5px;
+
+  margin-bottom: 20px;
+}
+
+.shop-hero-content h1 {
+  font-size: 75px;
+
+  font-family: "Playfair Display", serif;
+}
+
+/* SHOP */
+
+.shop-container {
+  width: 90%;
+  max-width: 1300px;
+
+  margin: auto;
+
+  padding: 120px 0;
+}
+
+.shop-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 70px;
+}
+
+.small-title {
+  color: #ff4d8d;
+
+  letter-spacing: 5px;
+
+  margin-bottom: 15px;
+}
+
+.shop-top h2 {
+  font-size: 55px;
+
+  font-family: "Playfair Display", serif;
+}
+
+.shop-top button {
+  padding: 16px 35px;
+
+  border: none;
+  border-radius: 50px;
+
+  background: #ff4d8d;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+/* GRID */
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+}
+
+/* CARD */
+
+.shop-card {
+  background: #151515;
+
+  border-radius: 30px;
+
+  overflow: hidden;
+
+  transition: 0.4s;
+
+  position: relative;
+}
+
+.shop-card:hover {
+  transform: translateY(-10px);
+}
+
+.shop-image {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.shop-image img {
+  width: 100%;
+  height: 450px;
+
+  object-fit: cover;
+
+  transition: 0.4s;
+}
+
+.shop-card:hover img {
+  transform: scale(1.1);
+}
+
+/* ICONS */
+
+.shop-icons {
+  position: absolute;
+
+  top: 20px;
+  right: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+.shop-icons span {
+  width: 45px;
+  height: 45px;
+
+  background: rgba(255,255,255,0.2);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  font-size: 18px;
+}
+
+/* CONTENT */
+
+.shop-content {
+  padding: 30px;
+}
+
+.category {
+  color: #ff4d8d;
+
+  font-size: 14px;
+
+  letter-spacing: 3px;
+}
+
+.shop-content h3 {
+  margin: 18px 0;
+
+  font-size: 28px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.price-row p {
+  font-size: 24px;
+
+  font-weight: 600;
+}
+
+.price-row button {
+  padding: 12px 22px;
+
+  border: none;
+  border-radius: 50px;
+
+  background: #ff4d8d;
+
+  color: white;
+
+  font-size: 14px;
+
+  transition: 0.3s;
+}
+
+.price-row button:hover {
+  transform: scale(1.05);
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+
+@media screen and (max-width: 992px) {
+  .shop-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .shop-top {
+    flex-direction: column;
+
+    gap: 30px;
+
+    align-items: flex-start;
+  }
+
+  .shop-hero-content h1 {
+    font-size: 55px;
+  }
+
+  .shop-top h2 {
+    font-size: 42px;
+  }
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media screen and (max-width: 768px) {
+  .shop-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-hero-content h1 {
+    font-size: 40px;
+  }
+
+  .shop-top h2 {
+    font-size: 34px;
+  }
+
+  .shop-image img {
+    height: 380px;
+  }
+
+  .price-row {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+
+  .price-row button {
+    width: 100%;
+  }
+}
+
+/* ========================= */
+/* SMALL MOBILE */
+/* ========================= */
+
+@media screen and (max-width: 576px) {
+  .shop-container {
+    width: 92%;
+  }
+
+  .shop-hero-content h1 {
+    font-size: 30px;
+  }
+
+  .shop-top h2 {
+    font-size: 28px;
+  }
+
+  .shop-card {
+    border-radius: 20px;
+  }
+
+  .shop-content {
+    padding: 22px;
+  }
+
+  .shop-content h3 {
+    font-size: 22px;
+  }
+
+  .shop-image img {
+    height: 320px;
+  }
+}

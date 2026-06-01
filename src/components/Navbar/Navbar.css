@@ -1,0 +1,149 @@
+.navbar {
+  width: 100%;
+  padding: 20px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.nav-container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+
+.logo {
+  font-size: 32px;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 5px;
+}
+
+/* LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links li a {
+  color: white;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.nav-links li a:hover {
+  color: #ff4d8d;
+}
+
+/* BUTTON */
+
+.nav-btn {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 50px;
+  background: #ff4d8d;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  transform: scale(1.05);
+}
+
+/* MENU ICON */
+
+.menu-icon {
+  display: none;
+  font-size: 34px;
+  color: white;
+  cursor: pointer;
+}
+
+/* MOBILE MENU */
+
+.mobile-menu {
+  position: fixed;
+  top: 90px;
+  right: -100%;
+  width: 280px;
+  height: 100vh;
+  background: #111111;
+  padding: 50px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  transition: 0.4s;
+  z-index: 999;
+}
+
+.mobile-menu a {
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.mobile-menu a:hover {
+  color: #ff4d8d;
+}
+
+.show-menu {
+  right: 0;
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+
+@media screen and (max-width: 992px) {
+  .nav-links {
+    gap: 25px;
+  }
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media screen and (max-width: 768px) {
+
+  .nav-links,
+  .nav-btn {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+}
+
+/* ========================= */
+/* SMALL MOBILE */
+/* ========================= */
+
+@media screen and (max-width: 576px) {
+  .nav-container {
+    width: 92%;
+  }
+
+  .mobile-menu {
+    width: 240px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+}

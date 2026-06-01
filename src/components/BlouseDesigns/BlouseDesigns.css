@@ -1,0 +1,54 @@
+.blouse {
+  padding: 120px 0;
+}
+
+.blouse-grid {
+  width: 90%;
+  max-width: 1300px;
+
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+}
+
+.blouse-card {
+  overflow: hidden;
+
+  border-radius: 30px;
+}
+
+.blouse-card img {
+  width: 100%;
+  height: 500px;
+
+  object-fit: cover;
+
+  transition: 0.4s;
+}
+
+.blouse-card:hover img {
+  transform: scale(1.1);
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+
+@media screen and (max-width: 992px) {
+  .blouse-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media screen and (max-width: 768px) {
+  .blouse-grid {
+    grid-template-columns: 1fr;
+  }
+}

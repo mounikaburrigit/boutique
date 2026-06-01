@@ -1,0 +1,242 @@
+.about-page {
+  padding-top: 90px;
+}
+
+/* HERO */
+
+.about-hero {
+  height: 60vh;
+
+  background-image: url("https://images.unsplash.com/photo-1529139574466-a303027c1d8b");
+
+  background-size: cover;
+  background-position: center;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-overlay {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.about-content {
+  position: relative;
+  z-index: 2;
+
+  text-align: center;
+}
+
+.about-content p {
+  color: #ff4d8d;
+
+  letter-spacing: 5px;
+
+  margin-bottom: 20px;
+}
+
+.about-content h1 {
+  font-size: 70px;
+
+  font-family: "Playfair Display", serif;
+
+  max-width: 700px;
+}
+
+/* ABOUT SECTION */
+
+.about-container {
+  width: 90%;
+  max-width: 1300px;
+
+  margin: auto;
+
+  padding: 120px 0;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 60px;
+  align-items: center;
+}
+
+.about-left img {
+  width: 100%;
+  height: 700px;
+
+  object-fit: cover;
+
+  border-radius: 30px;
+}
+
+.small-title {
+  color: #ff4d8d;
+
+  letter-spacing: 5px;
+
+  margin-bottom: 20px;
+}
+
+.about-right h2 {
+  font-size: 55px;
+
+  line-height: 1.2;
+
+  margin-bottom: 30px;
+
+  font-family: "Playfair Display", serif;
+}
+
+.about-description {
+  color: #cbd5e1;
+
+  line-height: 1.8;
+
+  margin-bottom: 25px;
+}
+
+.about-features {
+  margin-top: 40px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+.feature-card {
+  background: #151515;
+
+  padding: 30px;
+
+  border-radius: 25px;
+
+  text-align: center;
+}
+
+.feature-card h3 {
+  color: #ff4d8d;
+
+  font-size: 35px;
+
+  margin-bottom: 10px;
+}
+
+/* MISSION */
+
+.mission-section {
+  width: 90%;
+  max-width: 1300px;
+
+  margin: auto;
+
+  padding-bottom: 120px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 40px;
+}
+
+.mission-box {
+  background: #151515;
+
+  padding: 50px;
+
+  border-radius: 30px;
+}
+
+.mission-box h2 {
+  margin-bottom: 25px;
+
+  font-size: 40px;
+
+  font-family: "Playfair Display", serif;
+}
+
+.mission-box p,
+.mission-box li {
+  color: #cbd5e1;
+
+  line-height: 2;
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+
+@media screen and (max-width: 992px) {
+  .about-container,
+  .mission-section {
+    grid-template-columns: 1fr;
+  }
+
+  .about-content h1 {
+    font-size: 55px;
+  }
+
+  .about-right h2 {
+    font-size: 45px;
+  }
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media screen and (max-width: 768px) {
+  .about-content h1 {
+    font-size: 40px;
+  }
+
+  .about-right h2 {
+    font-size: 36px;
+  }
+
+  .about-left img {
+    height: 500px;
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-box {
+    padding: 35px;
+  }
+}
+
+/* ========================= */
+/* SMALL MOBILE */
+/* ========================= */
+
+@media screen and (max-width: 576px) {
+  .about-container,
+  .mission-section {
+    width: 92%;
+  }
+
+  .about-content h1 {
+    font-size: 30px;
+  }
+
+  .about-right h2 {
+    font-size: 28px;
+  }
+
+  .about-left img {
+    height: 350px;
+  }
+
+  .mission-box h2 {
+    font-size: 30px;
+  }
+}
